@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Movie Watchlist</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>🎬 My Watchlist</h1>
+
+  <!-- Add Item Form -->
+  <form id="movieForm">
+    <input type="text" id="title" placeholder="Title" required>
+
+    <select id="category">
+      <option value="Movie">Movie</option>
+      <option value="TV Show">TV Show</option>
+      <option value="Anime">Anime</option>
+    </select>
+
+    <input type="text" id="genre" placeholder="Genre">
+
+    <select id="status">
+      <option value="Planned">Planned</option>
+      <option value="Watching">Watching</option>
+      <option value="Finished">Finished</option>
+    </select>
+
+    <input type="number" id="rating" placeholder="Rating (1-5)" min="1" max="5">
+    <input type="text" id="notes" placeholder="Notes">
+
+    <button type="submit">Add Item</button>
+  </form>
+
+  <!-- Filters -->
+  <div class="filters">
+    <input type="text" id="search" placeholder="Search title">
+
+    <select id="filterCategory">
+      <option value="All">All Categories</option>
+      <option value="Movie">Movie</option>
+      <option value="TV Show">TV Show</option>
+      <option value="Anime">Anime</option>
+    </select>
+
+    <select id="filterStatus">
+      <option value="All">All Statuses</option>
+      <option value="Planned">Planned</option>
+      <option value="Watching">Watching</option>
+      <option value="Finished">Finished</option>
+    </select>
+  </div>
+
+  <!-- Cards -->
+  <div id="movieList"></div>
+
+  <!-- Import / Export -->
+  <div class="storage">
+    <button id="exportBtn">Export JSON</button>
+    <input type="file" id="importInput">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
